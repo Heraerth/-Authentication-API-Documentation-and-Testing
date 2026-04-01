@@ -1,0 +1,10 @@
+Implementing JWT authentication provides a stateless way to secure the Student API,
+ensuring that only users with a valid token can modify or view data. This is more
+scalable than traditional session-based authentication because the server doesn't
+need to store session IDs in a database. Integrating Swagger UI through drf-yasg
+significantly improved the developer experience by providing an interactive
+playground to test endpoints without writing external scripts. During the lab,I 
+encountered a 500 error caused by a missing trailing slash on a POST request, 
+which highlighted the importance of checking server logs for real-time debugging. 
+Overall, these tools combine to create a professional, documented, and secure 
+RESTful service.

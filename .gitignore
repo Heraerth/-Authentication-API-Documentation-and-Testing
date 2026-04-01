@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# SQLite database
+db.sqlite3
+
+# Django secret key (or any .env files if you use them)
+.env
+local_settings.py
+
+# IDE specific files
+.vscode/
+.idea/
+
+# Static and Media files
+staticfiles/
+media/
+
+# Log files
+*.log
